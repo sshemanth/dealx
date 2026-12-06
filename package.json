@@ -27,7 +27,7 @@
     "ai:ui-check": "npm run build && node --import tsx scripts/autonomous-ui-check.ts"
   },
   "dependencies": {
-    "@astryxdesign/core": "^0.7.16",
+    "@astryxdesign/core": "^0.7.17",
     "@astryxdesign/theme-neutral": "^0.7.16",
     "@astryxdesign/theme-stone": "^0.7.16",
     "@fontsource/barlow-semi-condensed": "^5.3.0",
